@@ -33,3 +33,11 @@ https://:project.pages.dev/*
   X-Robots-Tag: noindex
 https://:version.:project.pages.dev/*
   X-Robots-Tag: noindex
+
+# The Complete Parents Guide comes in three versions with the same text (screen, print, dyslexia-friendly).
+# Point search engines at the screen version, the one /guides links to, so the print and dyslexia-friendly
+# copies are not reported as duplicates (Search Console, 30 Nov 2026). All three still download as normal.
+/guides/CSG_Complete_Parents_Guide_Light.pdf
+  Link: <https://guides.cybersafetyguy.com/guides/CSG_Complete_Parents_Guide_Dark.pdf>; rel="canonical"
+/guides/CSG_Complete_Parents_Guide_Dyslexic.pdf
+  Link: <https://guides.cybersafetyguy.com/guides/CSG_Complete_Parents_Guide_Dark.pdf>; rel="canonical"
