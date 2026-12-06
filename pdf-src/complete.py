@@ -108,6 +108,8 @@ strong, b {{ color: var(--white); font-weight: 600; }}
 .cover .kicker {{ color: var(--cyan); letter-spacing: .16em; text-transform: uppercase; font-weight: 600; font-size: 10pt; }}
 .cover h1 {{ font-size: 34pt; line-height: 1.05; margin: 10px 0 14px; }}
 .cover p {{ max-width: 120mm; margin: 0 auto; }}
+.dedication {{ height: 250mm; display: flex; align-items: center; justify-content: center; text-align: center; break-after: page; }}
+.dedication p {{ max-width: 100mm; font-style: italic; font-size: 14pt; line-height: 1.6; color: var(--muted); }}
 .cover .charity {{ margin-top: 40px; font-size: 9.5pt; color: var(--muted); }}
 .toc {{ break-after: page; }}
 .toc > h1 {{ font-size: 24pt; margin-bottom: 14px; }}
@@ -159,6 +161,7 @@ ul.qs li::before {{ content: "“"; position: absolute; left: 2px; top: -3px; co
   <p>Plain-English online safety for parents, teachers and safeguarding professionals. Every guide is checked against the latest platform changes and UK guidance.</p>
   <p class="charity">100% of subscription income is donated to Childline (NSPCC)<br>cybersafetyguy.com · Childline 0800 1111 · childline.org.uk</p>
 </div>
+<div class="dedication"><p>For Colleen, my rock. Without you, none of this would exist, and neither would I.</p></div>
 <div class="toc"><h1>Contents</h1><div class="toc-cols">{"".join(toc)}
   <div class="toc-part"><h3>Help</h3><ul><li><span>Where to get help</span><i></i><b>{pages.get("help", "")}</b></li></ul></div></div></div>
 {"".join(body)}
