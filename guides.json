@@ -484,6 +484,21 @@
   {
     "id": "parental-controls",
     "type": "guide",
+    "title": "Christmas Device Setup Checklist",
+    "desc": "Giving a phone, tablet or console this Christmas? What to set up before it's wrapped, device by device.",
+    "image": "CSG_Christmas_device_setup_checklist.png",
+    "link": "https://guides.cybersafetyguy.com/guides/CSG_Christmas_device_setup_checklist.pdf",
+    "isNew": true,
+    "ageRating": "All ages affected",
+    "risks": [
+      "Controls left off on a new device",
+      "Strangers in console voice and party chat",
+      "Unapproved spending on a child's account"
+    ]
+  },
+  {
+    "id": "parental-controls",
+    "type": "guide",
     "title": "Screen Time & Device Overuse",
     "desc": "Practical steps for managing how long children spend online without the daily battle.",
     "image": "CSG_Screen_Time_Device_Overuse.png",
