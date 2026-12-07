@@ -1,0 +1,115 @@
+{
+  "slug": "christmas-device-setup",
+  "name": "Christmas device setup checklist",
+  "eyebrow": "Settings guide",
+  "updated": "2026-12-07",
+  "published": "2026-12-07",
+  "seo_title": "Christmas Device Setup Checklist for Parents",
+  "seo_description": "Giving a phone, tablet or console this Christmas? Set it up before it's wrapped: child accounts, parent apps and the settings that matter most.",
+  "h1": "New phone or console for Christmas? Set it up before you wrap it",
+  "lead": "Christmas morning, with an excited child and a device that wants an hour of updates, is the worst time to sort out parental controls. Here's what I'd do before the paper goes on, device by device, with the settings that matter most.",
+  "answer_question": "What should I do before giving a child a phone or console for Christmas?",
+  "answer": "Set it up before it's wrapped. Download the free parent app, create your child's account from your own phone where you can, run the updates, and switch on the settings that matter most: who can contact them, what they can spend and when the device switches off. Then agree a few family rules together before the box is opened.",
+  "sections": [
+    {
+      "heading": "Before the day: the head start",
+      "body": ["A little time in the week before Christmas saves a lot of stress on the day. These steps apply whatever the device is."],
+      "list": [
+        "Get the free parent app on your own phone and sign in to your own account. Apple's controls are built in (Settings → Family). For Android use Google Family Link, then Xbox Family Settings, PlayStation Family, or the Nintendo Switch Parental Controls app.",
+        "Create your child's account from your own phone now if you can. Apple, Google and PlayStation all let you do this before the device is even out of the box.",
+        "If you can, unbox it, charge it, run the updates and set it up, then wrap it again. New devices often need big updates before they work properly.",
+        "Don't put a payment card on your child's account. Gift cards, a monthly limit or approval requests work much better.",
+        "Decide where it charges overnight. I'd keep phones and tablets out of the bedroom at night.",
+        "Handing down an older phone or tablet? Reset it to factory settings first and set it up as new on your child's own account."
+      ]
+    },
+    {
+      "heading": "iPhone or iPad",
+      "body": ["Everything is managed from your own iPhone through Family Sharing, so you never need to take theirs."],
+      "list": [
+        "Create their account: Settings → Family → Add Member → Create Child Account. Apple asks parents to create the account for children under 13.",
+        "Set a Screen Time passcode that's different from the device passcode. Without it, your child can turn the controls off.",
+        "Settings → Family → your child → Screen Time Schedule for the hours the device is paused, and Time Allowances for daily limits. On iOS 26 and earlier these are called Downtime and App Limits.",
+        "Turn on Ask to Buy, so every download, paid or free, needs your OK.",
+        "Allowed Contacts → Contacts Only, and check Communication Safety is on. It blurs nudity in Messages and FaceTime and is on by default for under-18s."
+      ],
+      "after": ["The full walkthrough is in my [iPhone and iPad parental controls guide](/guides/iphone-parental-controls)."]
+    },
+    {
+      "heading": "Android phone or tablet",
+      "body": ["Google Family Link is free and runs on your phone, iPhone or Android."],
+      "list": [
+        "Create their account: Family Link → Add child, or choose \"For my child\" when you set up the new device. Under-13s get a supervised account with your consent.",
+        "Screen time → Daily limit and Downtime. The default is no limit at all, so do this first.",
+        "Controls → Google Play: set content ratings and require approval for purchases.",
+        "Controls → Google Chrome: Try to block explicit sites, or Only allow approved sites for younger children.",
+        "Controls → Contacts: choose who they can call and text."
+      ],
+      "after": ["The full walkthrough is in my [Android parental controls guide](/guides/android-parental-controls)."]
+    },
+    {
+      "heading": "PlayStation",
+      "list": [
+        "Create their account before the day: PlayStation Family app → Set Up Your Family, or on playstation.com → Family Management → Add a Child. Controls only work on a child account in your family.",
+        "Social Interactions: restrict communication, so people who aren't friends can't message or chat with them. Voice and party chat are the main route for strangers.",
+        "Content Filters: choose the age preset.",
+        "Manage Playtime: a daily limit and the hours they can play. You can approve extra time from your phone.",
+        "Manage Spending: set a monthly limit and don't store a card on their account."
+      ]
+    },
+    {
+      "heading": "Xbox",
+      "list": [
+        "Download Xbox Family Settings on your phone and sign in with your Microsoft account before the day. Add your child as a child account in your family when you set the console up: an adult account can't have controls.",
+        "Privacy → Communication and multiplayer: set chat and invites to Friends only. On Xbox this is the most important setting of all.",
+        "Content restrictions: set the PEGI age rating.",
+        "Screen time: a daily limit or a schedule for school days and weekends.",
+        "Spending: turn on parent approval for purchases and set a monthly limit."
+      ]
+    },
+    {
+      "heading": "Nintendo Switch or Switch 2",
+      "list": [
+        "Download the Nintendo Switch Parental Controls app on your phone. You need your own Nintendo Account (18+) to use it.",
+        "On the console: System Settings → Parental Controls, then link it to the app with the code it shows. Choose a PIN your child doesn't know.",
+        "Restriction Level: pick the preset for their age, then restrict communicating with others.",
+        "Switch 2 has built-in voice and video chat called GameChat. Under-16s can't use it until you approve each friend in the app.",
+        "Play time limits are set in the app. Spending is restricted on your Nintendo Account, not the console."
+      ]
+    },
+    {
+      "heading": "The conversation matters more than the settings",
+      "body": [
+        "Settings are a seatbelt, not a driver. The thing that keeps children safest is knowing they can come to you when something online feels wrong.",
+        "Agree a few rules together before the box is opened: where it charges, when it goes off, and what to do if someone they don't know gets in touch. My free [family digital agreement](/contract) is a good place to start.",
+        "Most of all, tell them that coming to you will never cost them the new device. Fear of losing it is one of the biggest reasons children keep quiet."
+      ]
+    }
+  ],
+  "teachers": "This is a useful link for the last newsletter before the holidays. The key messages for families: set new devices up before they're wrapped, create a child account rather than handing over an adult one, keep payment cards off children's accounts, restrict chat on consoles to friends only, and make sure children know they can talk about anything that worries them.",
+  "faq": [
+    {"q": "Can I set up parental controls before Christmas Day?", "a": "Yes, and I'd recommend it. You can download the parent apps and, for Apple, Google and PlayStation, create your child's account from your own phone in advance. If you can, unbox the device, run its updates and switch the settings on, then wrap it again."},
+    {"q": "Do I need my child's device to create their account?", "a": "Not for Apple (Settings → Family → Add Member → Create Child Account), Google (Family Link → Add child) or PlayStation (PlayStation Family app or Family Management on playstation.com). For Xbox, get the Xbox Family Settings app ready and add your child when you set the console up. For Nintendo, parental controls start on the console and link to the app."},
+    {"q": "Should my child have their own account or use mine?", "a": "Their own child account, always. Parental controls only work on a child account in your family. If they use your account, or an adult account, the controls can't be applied and they can see and buy whatever you can."},
+    {"q": "Should I put a payment card on my child's account?", "a": "No. Keep cards off children's accounts and use gift cards, a monthly spending limit or purchase approval instead. That way every purchase comes through you."},
+    {"q": "What's the most important setting on a games console?", "a": "Who can contact them. On PlayStation, Xbox and Nintendo, restrict chat and messages to friends only (or off for younger children). Voice and party chat with strangers is the main risk on consoles."},
+    {"q": "Can I set up a hand-me-down phone the same way?", "a": "Yes. Reset it to factory settings first so none of the old owner's accounts or apps are left on it, then set it up as new on your child's own account with the same steps."}
+  ],
+  "help": "Worried about something your child has seen or been sent? Childline is free and confidential on [0800 1111](tel:08001111), any time. You are not alone.",
+  "sources": [
+    "Apple Support, \"Set up parental controls\" (105121) and \"Create an Apple Account for your child\" (102617), accessed December 2026",
+    "Google Family Link help, \"Get started with Family Link\" and \"Create a Google Account for your child\", accessed December 2026",
+    "PlayStation, \"PlayStation family account set-up\" and the PlayStation Family app page, accessed December 2026",
+    "Xbox, Family hub and Xbox Family Settings app pages, accessed December 2026",
+    "Nintendo Support, parental controls pages for Nintendo Switch 2 and Nintendo Switch, accessed December 2026",
+    "Device settings as in the Cyber Safety Guy parental controls wizard, checked against official help pages on 16 November 2026"
+  ],
+  "pdf": "guides/CSG_Christmas_device_setup_checklist.pdf",
+  "image": "CSG_Christmas_device_setup_checklist",
+  "related": [
+    {"title": "Parental controls wizard", "text": "Settings for your child's devices and apps", "href": "/wizard"},
+    {"title": "Online gaming and voice chat", "text": "What to know about chat in games", "href": "/guides/online-gaming-voice-chat"},
+    {"title": "Family digital agreement", "text": "Agree the rules before the box is opened", "href": "/contract"},
+    {"title": "Why children don't tell", "text": "And how to make it easier", "href": "/guides/why-kids-dont-tell"}
+  ]
+}
