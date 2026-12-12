@@ -29,6 +29,7 @@
       "list": [
         "Create their account: Settings → Family → Add Member → Create Child Account. Apple asks parents to create the account for children under 13.",
         "Set a Screen Time passcode that's different from the device passcode. Without it, your child can turn the controls off.",
+        "Before you change any settings, update every device in your Family Sharing group, including your own, to iOS 27. Apple says the new Screen Time controls only work once all of them are updated.",
         "Settings → Family → your child → Screen Time Schedule for the hours the device is paused, and Time Allowances for daily limits. On iOS 26 and earlier these are called Downtime and App Limits.",
         "Turn on Ask to Buy, so every download, paid or free, needs your OK.",
         "Allowed Contacts → Contacts Only, and check Communication Safety is on. It blurs nudity in Messages and FaceTime and is on by default for under-18s."
@@ -40,7 +41,7 @@
       "body": ["Google Family Link is free and runs on your phone, iPhone or Android."],
       "list": [
         "Create their account: Family Link → Add child, or choose \"For my child\" when you set up the new device. Under-13s get a supervised account with your consent.",
-        "Screen time → Daily limit and Downtime. The default is no limit at all, so do this first.",
+        "Screen time → Daily limit and Downtime. A limit only starts once you turn on Daily limit, so do this first.",
         "Controls → Google Play: set content ratings and require approval for purchases.",
         "Controls → Google Chrome: Try to block explicit sites, or Only allow approved sites for younger children.",
         "Controls → Contacts: choose who they can call and text."
