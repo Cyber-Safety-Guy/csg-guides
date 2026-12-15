@@ -318,3 +318,11 @@ details.hub summary:focus-visible { outline: 3px solid var(--accent); outline-of
 .hub-panel a:hover, .hub-panel a:focus-visible { background: var(--tint); }
 .hub-panel a:hover b, .hub-panel a:focus-visible b { color: var(--accent-ink); }
 @media (max-width: 960px) { details.hub { position: static; } .header-inner { position: relative; } .hub-panel { left: 16px; right: 16px; width: auto; } }
+
+/* Get help in the menu (Dale, 15 Dec 2026): teal glow pill, same as cybersafetyguy.com */
+.site-nav a.nav-help { color: var(--heading); padding: 8px 16px; border: 1.5px solid var(--accent);
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 35%, transparent), 0 0 18px color-mix(in srgb, var(--accent) 55%, transparent); }
+.site-nav a.nav-help:hover, .site-nav a.nav-help:focus-visible { background: color-mix(in srgb, var(--accent) 26%, transparent); color: var(--heading);
+  box-shadow: 0 0 0 1px var(--accent), 0 0 26px color-mix(in srgb, var(--accent) 75%, transparent); }
+@media (max-width: 960px) { .site-nav a.nav-help { align-self: flex-start; margin: 4px 14px; } }
