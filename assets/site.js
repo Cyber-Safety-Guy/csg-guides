@@ -46,6 +46,11 @@
       paint();
     }
 
+    /* Resource hub: close on an outside press or Escape */
+    function openHub() { var h = document.querySelector("details.hub"); return h && h.open ? h : null; }
+    document.addEventListener("pointerdown", function (e) { var h = openHub(); if (h && !h.contains(e.target)) h.open = false; }, true);
+    document.addEventListener("keydown", function (e) { var h = openHub(); if (e.key === "Escape" && h) { h.open = false; h.querySelector("summary").focus(); } });
+
     var menuBtn = document.getElementById("menu-toggle");
     var nav = document.getElementById("site-nav");
     if (menuBtn && nav) {
