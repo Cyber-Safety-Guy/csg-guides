@@ -2,3 +2,6 @@
 # The family audit page was removed (Dale, 13 Nov 2026); old links go to the home page.
 /audit       /  301
 /audit.html  /  301
+# The conversation guide generator was replaced by the conversation cards (Dale, 22 Dec 2026).
+/conversation       https://conversation.cybersafetyguy.com/  301
+/conversation.html  https://conversation.cybersafetyguy.com/  301

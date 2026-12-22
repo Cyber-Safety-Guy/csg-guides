@@ -17,7 +17,6 @@ All pages share `style.css` and load Google Fonts. Each HTML page is self-contai
 - `index.html` — landing hub; dynamically counts guides and presentations by fetching `guides.json`
 - `guides.html` — filterable guide library; reads `guides.json` to render cards
 - `wizard.html` — 4-step parental controls wizard (age → device → app → concern); content is embedded directly in the HTML
-- `conversation.html` — conversation guide generator (role/age/platform/concern inputs)
 - `contract.html` — 3-tier printable digital safety contract
 - `presentations.html` — school presentations listing; reads `guides.json`
 - `social.html` — social media / contact page

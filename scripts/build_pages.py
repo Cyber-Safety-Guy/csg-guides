@@ -216,7 +216,6 @@ def write_llms(pages):
             f"- [Guide library]({BASE}/guides): every guide, including the Complete Parent's Guide PDF",
             f"- [Parental controls wizard]({BASE}/wizard): answer four questions for step-by-step settings for a child's device and apps",
             f"- [Threat radar]({BASE}/csg_threat_radar): current child online safety news",
-            f"- [Have the conversation]({BASE}/conversation): how to talk to a child about life online",
             f"- [Family safety contract]({BASE}/contract): agree the rules together", "",
             "## Optional", "",
             "- [Cyber Safety Guy](https://cybersafetyguy.com/): who Dale is, and free talks for schools and parents",
@@ -227,7 +226,7 @@ def write_llms(pages):
 
 STATIC_PAGES = {"/": ["index.html", "guides.json"], "/guides": ["guides.html", "guides.json"], "/wizard": ["wizard.html"],
                 "/csg_threat_radar": ["csg_threat_radar.html"], "/presentations": ["presentations.html"],
-                "/social": ["social.html"], "/contract": ["contract.html"], "/conversation": ["conversation.html"]}
+                "/social": ["social.html"], "/contract": ["contract.html"]}
 
 
 def last_changed(files):
