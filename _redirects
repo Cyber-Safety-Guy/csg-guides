@@ -5,3 +5,6 @@
 # The conversation guide generator was replaced by the conversation cards (Dale, 22 Dec 2026).
 /conversation       https://conversation.cybersafetyguy.com/worry  301
 /conversation.html  https://conversation.cybersafetyguy.com/worry  301
+# The threat radar was removed (Dale, 24 Dec 2026).
+/csg_threat_radar       /guides  301
+/csg_threat_radar.html  /guides  301

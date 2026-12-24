@@ -20,7 +20,6 @@ All pages share `style.css` and load Google Fonts. Each HTML page is self-contai
 - `contract.html` — 3-tier printable digital safety contract
 - `presentations.html` — school presentations listing; reads `guides.json`
 - `social.html` — social media / contact page
-- `csg_threat_radar.html` — live threat feed pulling from 11 RSS sources (BBC, Guardian, Gov.uk, Europol, etc.)
 
 ## Content data
 
