@@ -148,7 +148,7 @@ button, input, select, textarea { font: inherit; }
 .hero-circuit { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; opacity: 0.18; }
 [data-theme="light"] .hero-circuit { opacity: 0.28; }
 .hero-inner, .stats { position: relative; }
-.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; padding-bottom: 48px; }
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; padding-bottom: 48px; }
 .stat { background: var(--surface); border: 1px solid var(--line-card); border-radius: var(--radius); padding: 14px 10px; text-align: center; }
 .stat-num { font-family: var(--font-head); font-size: 30px; font-weight: 700; color: var(--accent-ink); line-height: 1.2; }
 .stat-label { font-size: 13px; color: var(--muted); }
@@ -157,7 +157,7 @@ button, input, select, textarea { font: inherit; }
   .hero-art { order: -1; }
   .hero-art img { width: 132px; }
   .hero-actions .btn { width: 100%; }
-  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); padding-bottom: 28px; }
+  .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); padding-bottom: 28px; }
 }
 
 /* ---------- Featured (Complete Parent's Guide) ---------- */
