@@ -88,6 +88,8 @@ def head(p, url):
 <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/space-grotesk-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/csg-nav.css">
+<script src="/assets/csg-nav.js" defer></script>
 <script src="/assets/site.js"></script>
 <script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=1)}
@@ -101,7 +103,7 @@ def chrome():
     """Header and footer, copied from the shared pages (index.html) so every page matches."""
     idx = (ROOT / "index.html").read_text(encoding="utf-8")
     header = idx[idx.index("<body>"):idx.index("</header>") + len("</header>")]
-    header = header.replace(' aria-current="page"', "").replace('<a href="/guides">', '<a href="/guides" aria-current="page">', 1)
+    header = header.replace(' aria-current="page"', "")
     footer = idx[idx.index('<footer class="bottom-footer">'):idx.index("</footer>") + len("</footer>")]
     return header + "\n", footer + "\n<script src=\"/assets/motion.js\" defer></script>\n</body>\n</html>\n"
 
