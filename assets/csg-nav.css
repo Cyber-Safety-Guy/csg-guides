@@ -1,0 +1,40 @@
+/* Shared Cyber Safety Guy menu (24 Dec 2026). The same file is on all four sites: change it everywhere together. */
+.csg-nav { display: flex; align-items: center; gap: 6px; margin-left: auto; font-size: 15px; line-height: 1.35; }
+.csg-nav a { text-decoration: none; color: var(--text, var(--fg)); }
+.csg-nav .csg-bar { display: flex; align-items: center; gap: 2px; }
+.csg-bar > a, .csg-tools > summary { display: inline-flex; align-items: center; min-height: 44px; padding: 0 9px; border-radius: 999px; font-weight: 700; white-space: nowrap; color: var(--text, var(--fg)); }
+.csg-nav .csg-bar > a[aria-current="page"], .csg-tools.csg-here > summary { background: color-mix(in srgb, #1FD0DC 20%, transparent); }
+.csg-nav .csg-bar > a:hover, .csg-tools > summary:hover { background: color-mix(in srgb, #1FD0DC 12%, transparent); }
+.csg-nav summary { list-style: none; cursor: pointer; }
+.csg-nav summary::-webkit-details-marker { display: none; }
+.csg-tools { position: relative; }
+.csg-tools > summary::after { content: ""; width: 6px; height: 6px; margin-left: 7px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); }
+.csg-panel { position: absolute; z-index: 200; background: var(--surface, #fff); border: 1px solid var(--line, #cde5e7); border-radius: 14px; padding: 8px; box-shadow: 0 12px 30px rgba(0,0,0,.28); text-align: left; }
+.csg-tools .csg-panel { top: calc(100% + 8px); right: 0; width: 320px; }
+.csg-nav .csg-panel a { display: block; padding: 10px 12px; border-radius: 10px; font-weight: 700; }
+.csg-panel a span { display: block; font-weight: 400; font-size: 13px; opacity: .85; }
+.csg-nav .csg-panel a:hover, .csg-nav .csg-panel a[aria-current="page"] { background: color-mix(in srgb, #1FD0DC 16%, transparent); }
+.csg-nav a.csg-help { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 999px; background: #A93226; color: #fff; font-weight: 700; white-space: nowrap; }
+.csg-nav a.csg-help:hover { background: #8E2A20; }
+.csg-menu { display: none; }
+.csg-menu > summary { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--line, #cde5e7); font-weight: 700; color: var(--text, var(--fg)); }
+.csg-nav summary:focus-visible, .csg-nav a:focus-visible { outline: 3px solid #1FD0DC; outline-offset: 2px; }
+.csg-menu .csg-panel { left: auto; right: 8px; width: min(380px, calc(100vw - 16px)); box-sizing: border-box; top: calc(100% + 2px); max-height: 75vh; overflow-y: auto; }
+.csg-panel .csg-group { padding: 10px 12px 2px; font-weight: 700; color: var(--text, var(--fg)); }
+.csg-panel .csg-sub { padding-left: 12px; }
+.csg-foot { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 22px; margin: 0; padding: 10px 16px; width: 100%; }
+.csg-foot a { display: inline-block; padding: 8px 0; }
+@media (max-width: 1180px) {
+  .csg-nav .csg-bar { display: none; }
+  .csg-menu { display: block; }
+  .csg-host { position: relative; }
+}
+@media (max-width: 460px) {
+  .csg-host { gap: 6px !important; padding-left: 10px !important; padding-right: 10px !important; flex-wrap: nowrap !important; }
+  .csg-host picture img { height: 40px !important; width: auto !important; }
+  .csg-nav a.csg-help, .csg-menu > summary { padding: 0 10px; font-size: 14px; }
+}
+@media print { .csg-nav, .csg-foot, nav.csg-section { display: none !important; } }
+@media (max-width: 460px) { .csg-menu .csg-panel { left: 8px; right: 8px; width: auto; } }
+@media (max-width: 360px) { .csg-host { gap: 4px !important; padding-left: 6px !important; padding-right: 6px !important; } .csg-host picture img { height: 32px !important; } .csg-host .csg-nav { gap: 4px; } .csg-nav a.csg-help, .csg-menu > summary { padding: 0 8px; } .csg-host .theme-toggle { min-width: 40px !important; width: 40px; padding: 0 !important; margin: 0 !important; } }
+.csg-foot { font-size: 14px; }
