@@ -183,7 +183,7 @@ button, input, select, textarea { font: inherit; }
 .tool h3 { font-size: 21px; margin-top: 4px; }
 .tool p { margin: 0; font-size: 15px; flex: 1; }
 .tool-cta { font-weight: 700; color: var(--accent-ink); font-size: 15px; }
-.tool.soon { opacity: 0.7; }
+.tool.soon { border-style: dashed; }
 .tool.soon:hover { transform: none; border-color: var(--line-card); }
 
 /* ---------- Newsletter band ---------- */
