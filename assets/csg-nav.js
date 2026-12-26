@@ -4,9 +4,10 @@
   function start() {
     var here = location.hostname.split(".")[0], path = location.pathname.replace(/\.html$/, "").replace(/\/$/, "") || "/";
     var section = "";
-    if (here === "academy" || here === "learning") section = location.hash === "#start" ? "start" : "academy";
+    if (here === "academy" || here === "learning") section = "academy";
     else if (here === "conversation") section = "tools";
     else if (here === "guides") section = /^\/(wizard|contract|presentations)/.test(path) ? "tools" : /^\/guides/.test(path) ? "guides" : "";
+    else if (/^\/start/.test(path)) section = "start";
     else if (/^\/talks/.test(path)) section = "talks";
     else if (/^\/about-dale/.test(path)) section = "about";
     document.querySelectorAll(".csg-nav [data-s]").forEach(function (a) {
