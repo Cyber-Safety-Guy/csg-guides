@@ -165,6 +165,18 @@ def page_html(p):
     return "\n".join(parts)
 
 
+def write_counts(n):
+    """The pages show the guide count before any script runs (and search engines read it), so set it at build."""
+    for name, patterns in {"index.html": [r'(id="stat-guides">)\d+'],
+                           "guides.html": [r'(content=")\d+(?= free guides)', r"(There are )\d+(?= to choose from)"]}.items():
+        f = SITE / name
+        s = f.read_text(encoding="utf-8")
+        for pat in patterns:
+            s, found = re.subn(pat, lambda m: m.group(1) + str(n), s)
+            assert found, f"guide count not found in {name}: {pat}"
+        f.write_text(s, encoding="utf-8")
+
+
 def main():
     pages = [json.loads(f.read_text(encoding="utf-8")) for f in sorted((ROOT / "pages").glob("*.json"))]
     (SITE / "guides").mkdir(exist_ok=True)
@@ -182,6 +194,8 @@ def main():
         if g.get("image"):
             g["v"] = ver("images/thumbs/" + re.sub(r"\.[a-z]+$", ".webp", g["image"]))
     gj.write_text(json.dumps(guides, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    write_counts(sum(1 for g in guides if g.get("type") == "guide"))
 
     # Sitemap: one entry per page, with its updated date
     sm = SITE / "sitemap.xml"
