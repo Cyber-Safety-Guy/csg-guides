@@ -644,13 +644,14 @@ const DEVICE_STEPS = {
   D1: { // iPhone/iPad
     C1: {
       steps:[
+        '<strong>Update every device</strong> in your Family Sharing group to version 27 first, including your own: Settings → Family → Get Started → Upgrade Now. Apple\'s new controls need this. If a device can\'t update, you can keep using the older Screen Time controls.',
         'On <strong>your</strong> iPhone: Settings → Family → your child\'s name → <strong>Screen Time</strong> → follow the prompts. Your child needs their own Apple Account in your Family Sharing group.',
         'When asked, set a <strong>Screen Time passcode</strong> that is different from the device passcode. Without it, your child can turn Screen Time off.',
         'Settings → Family → your child → <strong>Screen Time Schedule</strong> → turn on Schedule → Add Schedule → choose the days and times the device is paused (e.g. 9pm to 7am). On iOS 26 and earlier this is called Downtime.',
         'Settings → Family → your child → <strong>Time Allowances</strong> → Add → set daily limits for Entertainment, Games and Social Media. On iOS 26 and earlier this is called App Limits.',
         'Choose the apps and people that are <strong>always allowed</strong> (for example Phone and Maps) so they still work during scheduled time.'
       ],
-      tip:'The Screen Time passcode is the single most important step. Without it, a child can turn Screen Time off in seconds. You manage everything from your own iPhone, so you never need to take theirs.'
+      tip:'The Screen Time passcode is the single most important step. Without it, a child can turn Screen Time off in seconds. Once your family\'s devices are updated, you can manage everything from your own iPhone. Until then, you may need to change settings on your child\'s device using that passcode.'
     },
     C2: {
       steps:[
@@ -666,7 +667,7 @@ const DEVICE_STEPS = {
         'Settings → Family → your child → <strong>Allowed Contacts</strong> → During Screen Time → Contacts Only.',
         'Turn on <strong>Manage Contacts</strong> and choose the contacts you approve. Turn off Allow Contact Editing so your child has to ask you before adding someone new. This is on by default for under-13s.',
         'Settings → Apps → Messages → <strong>Screen Unknown Senders</strong> → On (messages from unknown numbers go to a separate list).',
-        'Settings → Family → your child → <strong>Communication Safety</strong> → check it is on. It blurs nudity in Messages and FaceTime and is on by default for under-18s.'
+        'Settings → Family → your child → <strong>Communication Safety</strong> → check it is on. It blurs nudity in Messages and FaceTime and is on by default for under-18s. From iOS 27 it also blurs gore and violence in shared photos and videos, but not in live FaceTime calls.'
       ],
       tip:'Allowed Contacts covers Apple\'s own apps: Phone, Messages and FaceTime. For Instagram, Snapchat, WhatsApp and Discord, see the platform guide below.'
     },
@@ -693,9 +694,9 @@ const DEVICE_STEPS = {
         'Download <strong>Google Family Link</strong> (free) on your phone from the App Store or Google Play.',
         'Open Family Link → Get Started → link your child\'s Google account. Under-13s get a supervised account.',
         'Family Link → your child → <strong>Screen time</strong> → Time limits → turn on <strong>Daily limit</strong>. Use Weekly schedule to set different days.',
-        'Screen time → <strong>App limits</strong> → set a time limit for any app, or mark an app as unlimited.',
-        'Screen time → <strong>Downtime</strong> → set the hours the device locks overnight. Use <strong>School time</strong> to limit the phone during lessons (emergency calls still work).',
-        'Family Link → Controls → <strong>Apps</strong> → block any app you haven\'t approved.'
+        'Screen time → Time limits → <strong>App limits</strong> → choose an app → set a time limit, or mark it as unlimited.',
+        'Screen time → Schedules → <strong>Downtime</strong> → set the hours the device locks overnight. Use <strong>School time</strong> to limit the phone during lessons (emergency calls still work).',
+        'Screen time → Time limits → App limits → choose any app you haven\'t approved → switch it from Allowed to <strong>Blocked</strong>.'
       ],
       tip:'The default is no screen time limit at all. Setting Downtime and a daily limit is the most useful single action, so do this before anything else.'
     },
@@ -780,6 +781,7 @@ const DEVICE_STEPS = {
   D4: { // Mac
     C1: {
       steps:[
+        '<strong>Update every device</strong> in your Family Sharing group to version 27 first, including your own: System Settings → Family → Get Started → Upgrade Now. Apple\'s new controls need this. If a device can\'t update, you can keep using the older Screen Time controls.',
         'On your Mac: System Settings → <strong>Family</strong> → your child\'s name → Screen Time → turn on. You can also manage it from your iPhone: Settings → Family.',
         'Set a <strong>Screen Time passcode</strong> that is different from the Mac login password.',
         'Screen Time Schedule → turn on → set the hours the Mac is paused. On macOS 26 and earlier this is called Downtime.',
@@ -981,7 +983,8 @@ const PLATFORM_STEPS = {
         'Teen Accounts can only be messaged by people they follow or are already connected to. Check it hasn\'t been changed: Settings and activity → Messages and story replies → <strong>Message controls</strong>.',
         'Teen Accounts are <strong>private</strong> by default. Under-16s need your permission to go public.',
         'Settings and activity → Tags and mentions → allow tags from <strong>People you follow</strong> only.',
-        'Family Centre: see who your child follows, who follows them and who they\'ve messaged in the past week (not the messages).'
+        'Family Centre: see who your child follows, who follows them and who they\'ve messaged in the past week (not the messages).',
+        'New for UK teens: Instagram is <strong>hiding their connection lists</strong> from other users, and is due to stop suggesting them to other people by mid-February 2027. This is rolling out in stages, so keep checking new followers together.'
       ],
       tip:'Family Centre doesn\'t let you read messages. It shows who your child is talking to and how long they spend on the app, which protects their privacy while keeping you informed.'
     },
@@ -1058,8 +1061,9 @@ const PLATFORM_STEPS = {
     C2: {
       steps:[
         'Family Pairing → <strong>Restricted Mode</strong> → turn on (filters content not appropriate for younger viewers).',
-        'Profile → Settings → Content preferences → <strong>Filter video keywords</strong> → add terms to block.',
-        'Under-16 accounts have DMs turned off by default — but age is self-reported. Verify this manually.'
+        'Family Pairing: <strong>filter keywords</strong> out of your child\'s For You feed from your own account. You can also do it on their phone: Profile → Settings → Content preferences → Filter video keywords.',
+        'Family Pairing: watch a <strong>sample of content</strong> from creators your child follows, to get a feel for what they see.',
+        'Under-16 accounts have DMs turned off by default, but age is self-reported. Verify this manually.'
       ],
       tip:'TikTok\'s algorithm learns from watch history. Short watch times and skipping sends a signal, but it takes time to recalibrate. Restricted Mode is the fastest way to reduce exposure.'
     },
@@ -1069,7 +1073,9 @@ const PLATFORM_STEPS = {
         'Privacy → Suggest your account to others → turn off.',
         'Privacy → Who can see your following list → Only me.',
         'Duet and Stitch are off for under-16s. For older teens: Privacy → Duet / Stitch → Friends or Off.',
-        'Family Pairing: see who your child follows and who follows them, and manage these settings remotely.'
+        'Family Pairing: see who your child follows, who follows them and who they\'ve blocked, and choose <strong>who can message them</strong>.',
+        'Family Pairing: see a <strong>weekly recap</strong> of your child\'s public posts and view counts, and limit or turn off comments.',
+        'TikTok also lists seeing <strong>who your teen is messaging</strong> (not what they say). This may not have reached your app yet.'
       ],
       tip:'Teen protections depend on the age entered at sign-up. Check your child\'s settings manually, whatever age they gave.'
     },
@@ -1227,8 +1233,9 @@ const PLATFORM_STEPS = {
     intro:'For under-13s, use <strong>YouTube Kids</strong> or a supervised YouTube account set up through Google Family Link. For teens, link a <strong>supervised teen account</strong> through Google\'s Family Centre to get time controls. The settings below also cover standard YouTube.',
     C1: {
       steps:[
-        'Supervised teen account: Google Family Centre → your child → Time management → set a daily <strong>Shorts feed limit</strong> (up to 2 hours, or zero to switch Shorts off).',
-        'YouTube app → Profile → Settings → General → <strong>Remind me to take a break</strong> and bedtime reminders.',
+        'Supervised teen account: in the YouTube app on your own phone, You → Settings → Family Centre → your child → Time management → set a daily <strong>Shorts feed limit</strong> (up to 2 hours, or zero to switch Shorts off).',
+        'In the same Time management tab, set <strong>take a break</strong> and bedtime reminders for your teen.',
+        'Not using supervision? On your child\'s phone: YouTube app → Profile → Settings → General → <strong>Remind me to take a break</strong> and bedtime reminders.',
         'YouTube Kids app (under 13): parent settings → Timer → set a daily limit.'
       ],
       tip:'YouTube\'s own reminders can be dismissed. Device-level limits are more effective for overall time, and the Shorts limit is the best tool for endless scrolling.'

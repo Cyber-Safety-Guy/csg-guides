@@ -10,7 +10,7 @@
       "id": "D1",
       "label": "iPhone & iPad",
       "tool": "iOS Screen Time",
-      "last_verified": "2026-11-16",
+      "last_verified": "2027-01-01",
       "help_url": "https://support.apple.com/en-gb/105121",
       "watch_urls": [
         "https://support.apple.com/en-gb/105121",
@@ -26,7 +26,7 @@
       "id": "D2",
       "label": "Android",
       "tool": "Google Family Link",
-      "last_verified": "2026-11-16",
+      "last_verified": "2027-01-01",
       "help_url": "https://support.google.com/families/answer/7103340?hl=en-GB",
       "watch_urls": [
         "https://support.google.com/families/answer/7103340?hl=en-GB",
@@ -40,7 +40,7 @@
       "id": "D3",
       "label": "Windows PC",
       "tool": "Microsoft Family Safety",
-      "last_verified": "2026-11-16",
+      "last_verified": "2027-01-01",
       "help_url": "https://support.microsoft.com/en-gb/family-safety/set-up-microsoft-family-safety",
       "watch_urls": [
         "https://support.microsoft.com/en-gb/family-safety/set-up-microsoft-family-safety",
@@ -54,7 +54,7 @@
       "id": "D4",
       "label": "Mac",
       "tool": "macOS Screen Time",
-      "last_verified": "2026-11-16",
+      "last_verified": "2027-01-01",
       "help_url": "https://support.apple.com/en-gb/guide/mac-help/mchlbcf0dfe2/mac",
       "watch_urls": [
         "https://support.apple.com/en-gb/guide/mac-help/mchlbcf0dfe2/mac",
@@ -68,7 +68,7 @@
       "id": "D5",
       "label": "Xbox",
       "tool": "Xbox Family Settings",
-      "last_verified": "2026-11-16",
+      "last_verified": "2027-01-01",
       "help_url": "https://www.xbox.com/en-GB/family-hub",
       "watch_urls": [
         "https://www.xbox.com/en-GB/family-hub"
@@ -81,7 +81,7 @@
       "id": "D6",
       "label": "PlayStation",
       "tool": "PlayStation Family app",
-      "last_verified": "2026-11-16",
+      "last_verified": "2027-01-01",
       "help_url": "https://www.playstation.com/en-gb/ps-family-app/",
       "watch_urls": [
         "https://www.playstation.com/en-gb/ps-family-app/"
@@ -94,7 +94,7 @@
       "id": "D7",
       "label": "Nintendo Switch",
       "tool": "Nintendo Switch Parental Controls",
-      "last_verified": "2026-11-16",
+      "last_verified": "2027-01-01",
       "help_url": "https://www.nintendo.com/en-gb/Support/Parental-Controls/Parental-Controls-for-Nintendo-Switch-2-and-Nintendo-Switch-Overview-FAQ-1494768.html",
       "watch_urls": [
         "https://www.nintendo.com/en-gb/Support/Parental-Controls/Parental-Controls-for-Nintendo-Switch-2-and-Nintendo-Switch-Overview-FAQ-1494768.html",
@@ -108,7 +108,7 @@
       "id": "P1",
       "label": "Instagram",
       "tool": "Instagram Teen Accounts and Family Centre",
-      "last_verified": "2026-11-16",
+      "last_verified": "2027-01-01",
       "help_url": "https://familycenter.meta.com/uk/instagram-safety/",
       "watch_urls": [],
       "news_queries": [
@@ -121,7 +121,7 @@
       "id": "P2",
       "label": "Snapchat",
       "tool": "Snapchat Family Centre",
-      "last_verified": "2026-11-16",
+      "last_verified": "2027-01-01",
       "help_url": "https://parents.snapchat.com/family-center?lang=en-GB",
       "watch_urls": [
         "https://parents.snapchat.com/family-center?lang=en-GB",
@@ -135,7 +135,7 @@
       "id": "P3",
       "label": "TikTok",
       "tool": "TikTok Family Pairing",
-      "last_verified": "2026-11-16",
+      "last_verified": "2027-01-01",
       "help_url": "https://www.tiktok.com/safety/en/tools-and-guides/guardians-guide",
       "watch_urls": [
         "https://www.tiktok.com/safety/en/tools-and-guides/guardians-guide"
@@ -148,7 +148,7 @@
       "id": "P4",
       "label": "WhatsApp",
       "tool": "WhatsApp Privacy Settings",
-      "last_verified": "2026-11-16",
+      "last_verified": "2027-01-01",
       "help_url": "https://faq.whatsapp.com/1726194421218271",
       "watch_urls": [],
       "news_queries": [
@@ -161,7 +161,7 @@
       "id": "P5",
       "label": "Discord",
       "tool": "Discord Family Center",
-      "last_verified": "2026-11-16",
+      "last_verified": "2027-01-01",
       "help_url": "https://discord.com/safety-family-center",
       "watch_urls": [
         "https://discord.com/safety-family-center",
@@ -175,7 +175,7 @@
       "id": "P6",
       "label": "Roblox",
       "tool": "Roblox Parental Controls (linked parent account)",
-      "last_verified": "2026-11-16",
+      "last_verified": "2027-01-01",
       "help_url": "https://about.roblox.com/parental-controls",
       "watch_urls": [
         "https://about.roblox.com/parental-controls"
@@ -188,7 +188,7 @@
       "id": "P7",
       "label": "YouTube",
       "tool": "YouTube Restricted Mode",
-      "last_verified": "2026-11-16",
+      "last_verified": "2027-01-01",
       "help_url": "https://support.google.com/youtube/answer/13877231?hl=en-GB",
       "watch_urls": [
         "https://support.google.com/youtube/answer/13877231?hl=en-GB",
